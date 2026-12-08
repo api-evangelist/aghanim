@@ -72,7 +72,7 @@ Aghanim is a direct-to-consumer (DTC) enablement platform for mobile games, foun
 
 Everything profiled for Aghanim is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/aghanim/](https://apis.io/providers/aghanim/)** — or go straight to one of the APIs or properties below.
 
-### APIs (27)
+### APIs (32)
 
 - [Aghanim Achievements API](https://apis.io/apis/aghanim/aghanim-achievements-api/) — The Achievements API from Aghanim — 3 operation(s) for achievements.
 - [Aghanim Coupons API](https://apis.io/apis/aghanim/aghanim-coupons-api/) — The Coupons API from Aghanim — 3 operation(s) for coupons.
@@ -101,6 +101,11 @@ Everything profiled for Aghanim is published on APIs.io rather than in this repo
 - [Aghanim Users API](https://apis.io/apis/aghanim/aghanim-users-api/) — The Users API from Aghanim — 5 operation(s) for users.
 - [Aghanim Videos API](https://apis.io/apis/aghanim/aghanim-videos-api/) — The Videos API from Aghanim — 2 operation(s) for videos.
 - [Aghanim Webhooks API](https://apis.io/apis/aghanim/aghanim-webhooks-api/) — The Webhooks API from Aghanim — 4 operation(s) for webhooks.
+- [Aghanim Article Collections API](https://apis.io/apis/aghanim/aghanim-article-collections-api/) — Collections that group news posts
+- [Aghanim Articles API](https://apis.io/apis/aghanim/aghanim-articles-api/) — News posts of the game
+- [Aghanim Disputes API](https://apis.io/apis/aghanim/aghanim-disputes-api/) — Disputes (chargebacks) against the game's payments and the evidence to answer them
+- [Aghanim Fraud Alerts API](https://apis.io/apis/aghanim/aghanim-fraud-alerts-api/) — Fraud alerts that issuers report on payments
+- [Aghanim Store Rules API](https://apis.io/apis/aghanim/aghanim-store-rules-api/) — Rules that build the store and decide who can open it
 
 ### Published properties
 
@@ -123,6 +128,43 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Aghanim Agentic Access](https://apis.io/agentic-access/aghanim/aghanim-agentic-access/)
+
+#### JSON Schema (111)
+
+The data models the API reads and writes.
+
+- [AchievementBulkUpdate](https://apis.io/schemas/aghanim/aghanim-achievement-bulk-update/)
+- [AchievementCreate](https://apis.io/schemas/aghanim/aghanim-achievement-create/)
+- [AchievementRead](https://apis.io/schemas/aghanim/aghanim-achievement-read/)
+- [AchievementUnlockRequest](https://apis.io/schemas/aghanim/aghanim-achievement-unlock-request/)
+- [AchievementUpdate](https://apis.io/schemas/aghanim/aghanim-achievement-update/)
+- [IssueLoyaltyPointsRequest](https://apis.io/schemas/aghanim/aghanim-aghanim-loyalty-schemas-issue-loyalty-points-request/)
+- [IssueLoyaltyPointsRequest](https://apis.io/schemas/aghanim/aghanim-aghanim-s2s-player-schemas-issue-loyalty-points-request/)
+- [SubscriptionRead](https://apis.io/schemas/aghanim/aghanim-aghanim-s2s-player-subscription-schemas-subscription-read/)
+- [SubscriptionRead](https://apis.io/schemas/aghanim/aghanim-aghanim-subscription-item-schemas-subscription-read/)
+- [AuthenticateRequest](https://apis.io/schemas/aghanim/aghanim-authenticate-request/)
+- [BulkCampaignUpdate](https://apis.io/schemas/aghanim/aghanim-bulk-campaign-update/)
+- [Campaign](https://apis.io/schemas/aghanim/aghanim-campaign/)
+- [CampaignCreate](https://apis.io/schemas/aghanim/aghanim-campaign-create/)
+- [CampaignUpdate](https://apis.io/schemas/aghanim/aghanim-campaign-update/)
+- [CouponBulkUpdate](https://apis.io/schemas/aghanim/aghanim-coupon-bulk-update/)
+- [CouponCreate](https://apis.io/schemas/aghanim/aghanim-coupon-create/)
+- [CouponRead](https://apis.io/schemas/aghanim/aghanim-coupon-read/)
+- [CouponUpdate](https://apis.io/schemas/aghanim/aghanim-coupon-update/)
+- [CreatorCreate](https://apis.io/schemas/aghanim/aghanim-creator-create/)
+- [CreatorRead](https://apis.io/schemas/aghanim/aghanim-creator-read/)
+- [CreatorSocialAccountRead](https://apis.io/schemas/aghanim/aghanim-creator-social-account-read/)
+- [CreatorUpdate](https://apis.io/schemas/aghanim/aghanim-creator-update/)
+- [DailyRewardCreate](https://apis.io/schemas/aghanim/aghanim-daily-reward-create/)
+- [DailyRewardRead](https://apis.io/schemas/aghanim/aghanim-daily-reward-read/)
+- [DailyRewardUpdate](https://apis.io/schemas/aghanim/aghanim-daily-reward-update/)
+- …and 86 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Aghanim Context](https://apis.io/jsonld/aghanim/aghanim-context/)
 
 #### Collections (27)
 
@@ -167,12 +209,13 @@ Spectral rulesets for the provider's contracts.
 
 - [Aghanim API Rules](https://apis.io/rules/aghanim/aghanim-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Aghanim Authentication](https://apis.io/security/aghanim/aghanim-authentication/)
 - [Aghanim Domain Security](https://apis.io/security/aghanim/aghanim-domain-security/)
+- [Aghanim Vulnerability Disclosure](https://apis.io/security/aghanim/aghanim-vulnerability-disclosure/)
 
 ## Where to find this API
 
@@ -185,24 +228,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Sign up](https://dashboard.aghanim.com/onboarding)
 - [Support](https://support.aghanim.com/en_US/general)
 - [Blog](https://blog.aghanim.com)
+- [Security](https://support.aghanim.com/bounty-program)
 - [Terms of service](https://aghanim.com/general-service)
 - [Privacy policy](https://aghanim.com/privacy)
 - [Status](https://status.aghanim.com)
 
 ## API Evangelist rating
 
-**Kin Score 50.7** — developing · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 51.2** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 68.0 |
+| Contract quality | 70.1 |
 | Contract governance | 18.2 |
 | Operational transparency | 19.0 |
 | Developer ergonomics | 73.2 |
 | Access clarity | 29.8 |
 
-**Agent readiness 36.8** — agent-ready
+**Agent readiness 39.2** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -213,9 +257,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | documented (partial credit) |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -231,6 +275,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 17.0** — Payments
 
