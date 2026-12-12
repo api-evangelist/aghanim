@@ -74,38 +74,38 @@ Everything profiled for Aghanim is published on APIs.io rather than in this repo
 
 ### APIs (32)
 
-- [Aghanim Achievements API](https://apis.io/apis/aghanim/aghanim-achievements-api/) — The Achievements API from Aghanim — 3 operation(s) for achievements.
-- [Aghanim Coupons API](https://apis.io/apis/aghanim/aghanim-coupons-api/) — The Coupons API from Aghanim — 3 operation(s) for coupons.
-- [Aghanim Creators API](https://apis.io/apis/aghanim/aghanim-creators-api/) — The Creators API from Aghanim — 4 operation(s) for creators.
-- [Aghanim Daily Rewards API](https://apis.io/apis/aghanim/aghanim-daily-rewards-api/) — The Daily Rewards API from Aghanim — 3 operation(s) for daily rewards.
-- [Aghanim GDPR Requests API](https://apis.io/apis/aghanim/aghanim-gdpr-requests-api/) — The GDPR Requests API from Aghanim — 1 operation(s) for gdpr requests.
-- [Aghanim Item Categories API](https://apis.io/apis/aghanim/aghanim-item-categories-api/) — The Item Categories API from Aghanim — 2 operation(s) for item categories.
-- [Aghanim Items API](https://apis.io/apis/aghanim/aghanim-items-api/) — The Items API from Aghanim — 3 operation(s) for items.
-- [Aghanim Leaderboards API](https://apis.io/apis/aghanim/aghanim-leaderboards-api/) — The Leaderboards API from Aghanim — 5 operation(s) for leaderboards.
-- [Aghanim LiveOps API](https://apis.io/apis/aghanim/aghanim-liveops-api/) — The LiveOps API from Aghanim — 5 operation(s) for liveops.
-- [Aghanim Locales API](https://apis.io/apis/aghanim/aghanim-locales-api/) — The Locales API from Aghanim — 2 operation(s) for locales.
-- [Aghanim Loyalty Program API](https://apis.io/apis/aghanim/aghanim-loyalty-program-api/) — The Loyalty Program API from Aghanim — 4 operation(s) for loyalty program.
-- [Aghanim News API](https://apis.io/apis/aghanim/aghanim-news-api/) — The News API from Aghanim — 2 operation(s) for news.
-- [Aghanim Orders API](https://apis.io/apis/aghanim/aghanim-orders-api/) — The Orders API from Aghanim — 4 operation(s) for orders.
-- [Aghanim Pages API](https://apis.io/apis/aghanim/aghanim-pages-api/) — The Pages API from Aghanim — 3 operation(s) for pages.
-- [Aghanim Payments API](https://apis.io/apis/aghanim/aghanim-payments-api/) — The Payments API from Aghanim — 1 operation(s) for payments.
-- [Aghanim Players API](https://apis.io/apis/aghanim/aghanim-players-api/) — The Players API from Aghanim — 4 operation(s) for players.
-- [Aghanim Players' Marketing Consents API](https://apis.io/apis/aghanim/aghanim-players-marketing-consents-api/) — The Players' Marketing Consents API from Aghanim — 2 operation(s) for players' marketing consents.
-- [Aghanim Players' Subscriptions API](https://apis.io/apis/aghanim/aghanim-players-subscriptions-api/) — The Players' Subscriptions API from Aghanim — 3 operation(s) for players' subscriptions.
-- [Aghanim Price Points API](https://apis.io/apis/aghanim/aghanim-price-points-api/) — The Price Points API from Aghanim — 1 operation(s) for price points.
-- [Aghanim Price Templates API](https://apis.io/apis/aghanim/aghanim-price-templates-api/) — The Price Templates API from Aghanim — 2 operation(s) for price templates.
-- [Aghanim Segmentation API](https://apis.io/apis/aghanim/aghanim-segmentation-api/) — The Segmentation API from Aghanim — 5 operation(s) for segmentation.
-- [Aghanim Store Promotions API](https://apis.io/apis/aghanim/aghanim-store-promotions-api/) — The Store Promotions API from Aghanim — 5 operation(s) for store promotions.
-- [Aghanim Stores API](https://apis.io/apis/aghanim/aghanim-stores-api/) — The Stores API from Aghanim — 11 operation(s) for stores.
-- [Aghanim Translation Glossaries API](https://apis.io/apis/aghanim/aghanim-translation-glossaries-api/) — The Translation Glossaries API from Aghanim — 2 operation(s) for translation glossaries.
-- [Aghanim Users API](https://apis.io/apis/aghanim/aghanim-users-api/) — The Users API from Aghanim — 5 operation(s) for users.
-- [Aghanim Videos API](https://apis.io/apis/aghanim/aghanim-videos-api/) — The Videos API from Aghanim — 2 operation(s) for videos.
-- [Aghanim Webhooks API](https://apis.io/apis/aghanim/aghanim-webhooks-api/) — The Webhooks API from Aghanim — 4 operation(s) for webhooks.
 - [Aghanim Article Collections API](https://apis.io/apis/aghanim/aghanim-article-collections-api/) — Collections that group news posts
 - [Aghanim Articles API](https://apis.io/apis/aghanim/aghanim-articles-api/) — News posts of the game
 - [Aghanim Disputes API](https://apis.io/apis/aghanim/aghanim-disputes-api/) — Disputes (chargebacks) against the game's payments and the evidence to answer them
 - [Aghanim Fraud Alerts API](https://apis.io/apis/aghanim/aghanim-fraud-alerts-api/) — Fraud alerts that issuers report on payments
 - [Aghanim Store Rules API](https://apis.io/apis/aghanim/aghanim-store-rules-api/) — Rules that build the store and decide who can open it
+- [Aghanim Achievements API](https://apis.io/apis/aghanim/aghanim-achievements-api/) — The Achievements API from Aghanim, for achievements.
+- [Aghanim Coupons API](https://apis.io/apis/aghanim/aghanim-coupons-api/) — The Coupons API from Aghanim, for coupons.
+- [Aghanim Creators API](https://apis.io/apis/aghanim/aghanim-creators-api/) — The Creators API from Aghanim, for creators.
+- [Aghanim Daily Rewards API](https://apis.io/apis/aghanim/aghanim-daily-rewards-api/) — The Daily Rewards API from Aghanim, for daily rewards.
+- [Aghanim GDPR Requests API](https://apis.io/apis/aghanim/aghanim-gdpr-requests-api/) — The GDPR Requests API from Aghanim, for gdpr requests.
+- [Aghanim Item Categories API](https://apis.io/apis/aghanim/aghanim-item-categories-api/) — The Item Categories API from Aghanim, for item categories.
+- [Aghanim Items API](https://apis.io/apis/aghanim/aghanim-items-api/) — The Items API from Aghanim, for items.
+- [Aghanim Leaderboards API](https://apis.io/apis/aghanim/aghanim-leaderboards-api/) — The Leaderboards API from Aghanim, for leaderboards.
+- [Aghanim Live Ops API](https://apis.io/apis/aghanim/aghanim-liveops-api/) — The LiveOps API from Aghanim, for liveops.
+- [Aghanim Locales API](https://apis.io/apis/aghanim/aghanim-locales-api/) — The Locales API from Aghanim, for locales.
+- [Aghanim Loyalty Program API](https://apis.io/apis/aghanim/aghanim-loyalty-program-api/) — The Loyalty Program API from Aghanim, for loyalty program.
+- [Aghanim News API](https://apis.io/apis/aghanim/aghanim-news-api/) — The News API from Aghanim, for news.
+- [Aghanim Orders API](https://apis.io/apis/aghanim/aghanim-orders-api/) — The Orders API from Aghanim, for orders.
+- [Aghanim Pages API](https://apis.io/apis/aghanim/aghanim-pages-api/) — The Pages API from Aghanim, for pages.
+- [Aghanim Payments API](https://apis.io/apis/aghanim/aghanim-payments-api/) — The Payments API from Aghanim, for payments.
+- [Aghanim Players API](https://apis.io/apis/aghanim/aghanim-players-api/) — The Players API from Aghanim, for players.
+- [Aghanim Players' Marketing Consents API](https://apis.io/apis/aghanim/aghanim-players-marketing-consents-api/) — The Players' Marketing Consents API from Aghanim, for players' marketing consents.
+- [Aghanim Players' Subscriptions API](https://apis.io/apis/aghanim/aghanim-players-subscriptions-api/) — The Players' Subscriptions API from Aghanim, for players' subscriptions.
+- [Aghanim Price Points API](https://apis.io/apis/aghanim/aghanim-price-points-api/) — The Price Points API from Aghanim, for price points.
+- [Aghanim Price Templates API](https://apis.io/apis/aghanim/aghanim-price-templates-api/) — The Price Templates API from Aghanim, for price templates.
+- [Aghanim Segmentation API](https://apis.io/apis/aghanim/aghanim-segmentation-api/) — The Segmentation API from Aghanim, for segmentation.
+- [Aghanim Store Promotions API](https://apis.io/apis/aghanim/aghanim-store-promotions-api/) — The Store Promotions API from Aghanim, for store promotions.
+- [Aghanim Stores API](https://apis.io/apis/aghanim/aghanim-stores-api/) — The Stores API from Aghanim, for stores.
+- [Aghanim Translation Glossaries API](https://apis.io/apis/aghanim/aghanim-translation-glossaries-api/) — The Translation Glossaries API from Aghanim, for translation glossaries.
+- [Aghanim Users API](https://apis.io/apis/aghanim/aghanim-users-api/) — The Users API from Aghanim, for users.
+- [Aghanim Videos API](https://apis.io/apis/aghanim/aghanim-videos-api/) — The Videos API from Aghanim, for videos.
+- [Aghanim Webhooks API](https://apis.io/apis/aghanim/aghanim-webhooks-api/) — The Webhooks API from Aghanim, for webhooks.
 
 ### Published properties
 
@@ -129,7 +129,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Aghanim Agentic Access](https://apis.io/agentic-access/aghanim/aghanim-agentic-access/)
 
-#### JSON Schema (111)
+#### JSON Schema (123)
 
 The data models the API reads and writes.
 
@@ -142,6 +142,10 @@ The data models the API reads and writes.
 - [IssueLoyaltyPointsRequest](https://apis.io/schemas/aghanim/aghanim-aghanim-s2s-player-schemas-issue-loyalty-points-request/)
 - [SubscriptionRead](https://apis.io/schemas/aghanim/aghanim-aghanim-s2s-player-subscription-schemas-subscription-read/)
 - [SubscriptionRead](https://apis.io/schemas/aghanim/aghanim-aghanim-subscription-item-schemas-subscription-read/)
+- [ArticleCollectionBulkUpdate](https://apis.io/schemas/aghanim/aghanim-article-collection-bulk-update/)
+- [ArticleCollectionCreate](https://apis.io/schemas/aghanim/aghanim-article-collection-create/)
+- [ArticleCollectionRead](https://apis.io/schemas/aghanim/aghanim-article-collection-read/)
+- [ArticleCollectionUpdate](https://apis.io/schemas/aghanim/aghanim-article-collection-update/)
 - [AuthenticateRequest](https://apis.io/schemas/aghanim/aghanim-authenticate-request/)
 - [BulkCampaignUpdate](https://apis.io/schemas/aghanim/aghanim-bulk-campaign-update/)
 - [Campaign](https://apis.io/schemas/aghanim/aghanim-campaign/)
@@ -154,11 +158,7 @@ The data models the API reads and writes.
 - [CreatorCreate](https://apis.io/schemas/aghanim/aghanim-creator-create/)
 - [CreatorRead](https://apis.io/schemas/aghanim/aghanim-creator-read/)
 - [CreatorSocialAccountRead](https://apis.io/schemas/aghanim/aghanim-creator-social-account-read/)
-- [CreatorUpdate](https://apis.io/schemas/aghanim/aghanim-creator-update/)
-- [DailyRewardCreate](https://apis.io/schemas/aghanim/aghanim-daily-reward-create/)
-- [DailyRewardRead](https://apis.io/schemas/aghanim/aghanim-daily-reward-read/)
-- [DailyRewardUpdate](https://apis.io/schemas/aghanim/aghanim-daily-reward-update/)
-- …and 86 more published on APIs.io
+- …and 98 more published on APIs.io
 
 #### JSON-LD (1)
 
